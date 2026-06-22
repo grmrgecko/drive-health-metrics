@@ -1,0 +1,185 @@
+{
+"Controllers":[
+{
+	"Command Status" : {
+		"CLI Version" : "008.0004.0000.0022 Apr 28, 2023",
+		"Operating system" : "Linux6.8.0-124-generic",
+		"Controller" : "0",
+		"Status" : "Success",
+		"Description" : "Show Drive Information Succeeded."
+	},
+	"Response Data" : {
+		"Drives List" : [
+			{
+				"Drive Information" : {
+					"EID:Slt" : "284:0",
+					"PID" : 275,
+					"State" : "Conf",
+					"Status" : "Online",
+					"DG" : 0,
+					"Size" : "893.75 GiB",
+					"Intf" : "NVMe",
+					"Med" : "SSD",
+					"SED_Type" : "-",
+					"SeSz" : "512B",
+					"Model" : "Dell DC NVMe PM9A3 RI U.2 960GB         ",
+					"Sp" : "U",
+					"LU/NS Count" : 1,
+					"Alt-EID" : "-"
+				},
+				"LU/NS Information" : [
+					{
+						"PID" : 275,
+						"LUN/NSID" : "0/1",
+						"Status" : "Online",
+						"Size" : "893.75 GiB"
+					}
+				],
+				"Drive Detailed Information" : {
+					"Shield Counter" : 0,
+					"Temperature(C)" : 30,
+					"Serial Number" : "S6JGNA0X000001      ",
+					"Vendor" : "NVMe    ",
+					"Model" : "Dell DC NVMe PM9A3 RI U.2 960GB         ",
+					"WWN" : "3100166D00000001",
+					"Firmware Revision Level" : "1.0.0   ",
+					"Logical Sector Size" : "512B",
+					"Physical Sector Size" : "512B",
+					"Raw size" : "894.252 GiB [0x6fc81ab0 Sectors]",
+					"Coerced size" : "893.75 GiB [0x6fb80000 Sectors]",
+					"Capable Speed" : "16.0GT/s",
+					"Capable Link Width" : "x4",
+					"Negotiated Link Width" : "x2",
+					"Drive position" : "DriveGroup:0, Span:0, Row:0",
+					"Sequence Number" : 2,
+					"Commissioned Spare" : "No",
+					"Emergency Spare" : "No",
+					"Successful Shield Diagnostics completed on(Localtime yyyy/mm/dd hh:mm:sec)" : "NA",
+					"SED Capable" : "No",
+					"ISE Capable" : "Yes",
+					"T10 Power Mode" : "No",
+					"Needs EKM Attention" : "No",
+					"Secured By EKM" : "No",
+					"Certified" : "Yes",
+					"Supported Data Format" : "PRP",
+					"Device port count" : 1,
+					"Path Information" : [
+						{
+							"WWID" : "0x4100166d002538c1",
+							"DevicePID" : 275,
+							"Path" : "Primary",
+							"Negotiated Speed" : "16.0GT/s",
+							"Num Phys/Lanes used" : "Unknown"
+						}
+					],
+					"LU/NS Properties" : {
+						"Media Error Count" : 0,
+						"Other Error Count" : 0,
+						"Predictive Failure Count" : 0,
+						"Last Predictive Failure Event Sequence Number" : 0,
+						"Logical Sector Size" : "512B",
+						"Physical Sector Size" : "512B",
+						"Raw size" : "894.252 GiB [0x6fc81ab0 Sectors]",
+						"Coerced size" : "893.75 GiB [0x6fb80000 Sectors]",
+						"FW managed drive security" : "No",
+						"Secured" : "No",
+						"Locked" : "No",
+						"PI Formatted" : "No",
+						"PI type" : "No PI",
+						"Number of bytes of user data in LBA" : "512B",
+						"Current Write Cache" : "Off",
+						"Default Write Cache" : "Off",
+						"Write Cache Changeable" : "No"
+					},
+					"Inquiry Data" : "4d 14 28 10 53 36 4a 47 4e 41 30 58 31 30 31 34 38 33 20 20 20 20 20 20 44 65 6c 6c 20 44 43 20 4e 56 4d 65 20 50 4d 39 41 33 20 52 49 20 55 2e 32 20 39 36 30 47 42 20 20 20 20 20 20 20 20 20 31 2e 30 2e 30 20 20 20 02 38 25 00 00 09 06 00 00 04 01 00 00 12 7a 00 00 12 7a 00 00 03 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 "
+				}
+			},
+			{
+				"Drive Information" : {
+					"EID:Slt" : "284:1",
+					"PID" : 276,
+					"State" : "Conf",
+					"Status" : "Online",
+					"DG" : 0,
+					"Size" : "893.75 GiB",
+					"Intf" : "NVMe",
+					"Med" : "SSD",
+					"SED_Type" : "-",
+					"SeSz" : "512B",
+					"Model" : "Dell DC NVMe PM9A3 RI U.2 960GB         ",
+					"Sp" : "U",
+					"LU/NS Count" : 1,
+					"Alt-EID" : "-"
+				},
+				"LU/NS Information" : [
+					{
+						"PID" : 276,
+						"LUN/NSID" : "0/1",
+						"Status" : "Online",
+						"Size" : "893.75 GiB"
+					}
+				],
+				"Drive Detailed Information" : {
+					"Shield Counter" : 0,
+					"Temperature(C)" : 32,
+					"Serial Number" : "S6JGNA0X000002      ",
+					"Vendor" : "NVMe    ",
+					"Model" : "Dell DC NVMe PM9A3 RI U.2 960GB         ",
+					"WWN" : "3100167200000002",
+					"Firmware Revision Level" : "1.0.0   ",
+					"Logical Sector Size" : "512B",
+					"Physical Sector Size" : "512B",
+					"Raw size" : "894.252 GiB [0x6fc81ab0 Sectors]",
+					"Coerced size" : "893.75 GiB [0x6fb80000 Sectors]",
+					"Capable Speed" : "16.0GT/s",
+					"Capable Link Width" : "x4",
+					"Negotiated Link Width" : "x2",
+					"Drive position" : "DriveGroup:0, Span:0, Row:1",
+					"Sequence Number" : 2,
+					"Commissioned Spare" : "No",
+					"Emergency Spare" : "No",
+					"Successful Shield Diagnostics completed on(Localtime yyyy/mm/dd hh:mm:sec)" : "NA",
+					"SED Capable" : "No",
+					"ISE Capable" : "Yes",
+					"T10 Power Mode" : "No",
+					"Needs EKM Attention" : "No",
+					"Secured By EKM" : "No",
+					"Certified" : "Yes",
+					"Supported Data Format" : "PRP",
+					"Device port count" : 1,
+					"Path Information" : [
+						{
+							"WWID" : "0x41001672002538c1",
+							"DevicePID" : 276,
+							"Path" : "Primary",
+							"Negotiated Speed" : "16.0GT/s",
+							"Num Phys/Lanes used" : "Unknown"
+						}
+					],
+					"LU/NS Properties" : {
+						"Media Error Count" : 0,
+						"Other Error Count" : 0,
+						"Predictive Failure Count" : 0,
+						"Last Predictive Failure Event Sequence Number" : 0,
+						"Logical Sector Size" : "512B",
+						"Physical Sector Size" : "512B",
+						"Raw size" : "894.252 GiB [0x6fc81ab0 Sectors]",
+						"Coerced size" : "893.75 GiB [0x6fb80000 Sectors]",
+						"FW managed drive security" : "No",
+						"Secured" : "No",
+						"Locked" : "No",
+						"PI Formatted" : "No",
+						"PI type" : "No PI",
+						"Number of bytes of user data in LBA" : "512B",
+						"Current Write Cache" : "Off",
+						"Default Write Cache" : "Off",
+						"Write Cache Changeable" : "No"
+					},
+					"Inquiry Data" : "4d 14 28 10 53 36 4a 47 4e 41 30 58 31 30 31 34 38 38 20 20 20 20 20 20 44 65 6c 6c 20 44 43 20 4e 56 4d 65 20 50 4d 39 41 33 20 52 49 20 55 2e 32 20 39 36 30 47 42 20 20 20 20 20 20 20 20 20 31 2e 30 2e 30 20 20 20 02 38 25 00 00 09 06 00 00 04 01 00 00 12 7a 00 00 12 7a 00 00 03 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 "
+				}
+			}
+		]
+	}
+}
+]
+}

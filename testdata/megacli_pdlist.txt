@@ -1,0 +1,189 @@
+                                     
+Adapter #0
+
+Enclosure Device ID: 64
+Slot Number: 0
+Drive's position: DiskGroup: 0, Span: 0, Arm: 0
+Enclosure position: 1
+Device Id: 22
+WWN: 5002538f31000001
+Sequence Number: 2
+Media Error Count: 0
+Other Error Count: 7
+Predictive Failure Count: 0
+Last Predictive Failure Event Seq Number: 0
+PD Type: SATA
+
+Raw Size: 1.819 TB [0xe8e088b0 Sectors]
+Non Coerced Size: 1.818 TB [0xe8d088b0 Sectors]
+Coerced Size: 1.818 TB [0xe8d00000 Sectors]
+Sector Size:  512
+Firmware state: Online, Spun Up
+Device Firmware Level: 2B6Q
+Shield Counter: 0
+Successful diagnostics completion on :  N/A
+SAS Address(0): 0x3b07b250d55b7500
+Connected Port Number: 0(path0) 
+Inquiry Data: S624NS0RA00001J     Samsung SSD 870 EVO 2TB                 SVT02B6Q
+FDE Capable: Capable
+FDE Enable: Disable
+Secured: Unsecured
+Locked: Unlocked
+Needs EKM Attention: No
+Foreign State: None 
+Device Speed: 6.0Gb/s 
+Link Speed: 6.0Gb/s 
+Media Type: Solid State Device
+Drive:  Not Certified
+Drive Temperature :31C (87.80 F)
+PI Eligibility:  No 
+Drive is formatted for PI information:  No
+PI: No PI
+Drive's NCQ setting : Enabled
+Port-0 :
+Port status: Active
+Port's Linkspeed: 6.0Gb/s 
+Drive has flagged a S.M.A.R.T alert : No
+
+
+
+Enclosure Device ID: 64
+Slot Number: 1
+Drive's position: DiskGroup: 0, Span: 0, Arm: 1
+Enclosure position: 1
+Device Id: 23
+WWN: 5002538f31000002
+Sequence Number: 2
+Media Error Count: 0
+Other Error Count: 6
+Predictive Failure Count: 0
+Last Predictive Failure Event Seq Number: 0
+PD Type: SATA
+
+Raw Size: 1.819 TB [0xe8e088b0 Sectors]
+Non Coerced Size: 1.818 TB [0xe8d088b0 Sectors]
+Coerced Size: 1.818 TB [0xe8d00000 Sectors]
+Sector Size:  512
+Firmware state: Online, Spun Up
+Device Firmware Level: 2B6Q
+Shield Counter: 0
+Successful diagnostics completion on :  N/A
+SAS Address(0): 0x3b07b250d55b7501
+Connected Port Number: 1(path0) 
+Inquiry Data: S624NS0RA00002L     Samsung SSD 870 EVO 2TB                 SVT02B6Q
+FDE Capable: Capable
+FDE Enable: Disable
+Secured: Unsecured
+Locked: Unlocked
+Needs EKM Attention: No
+Foreign State: None 
+Device Speed: 6.0Gb/s 
+Link Speed: 6.0Gb/s 
+Media Type: Solid State Device
+Drive:  Not Certified
+Drive Temperature :30C (86.00 F)
+PI Eligibility:  No 
+Drive is formatted for PI information:  No
+PI: No PI
+Drive's NCQ setting : Enabled
+Port-0 :
+Port status: Active
+Port's Linkspeed: 6.0Gb/s 
+Drive has flagged a S.M.A.R.T alert : No
+
+
+
+Enclosure Device ID: 64
+Slot Number: 2
+Drive's position: DiskGroup: 0, Span: 0, Arm: 2
+Enclosure position: 1
+Device Id: 20
+WWN: 5002538f31000003
+Sequence Number: 2
+Media Error Count: 0
+Other Error Count: 21
+Predictive Failure Count: 0
+Last Predictive Failure Event Seq Number: 0
+PD Type: SATA
+
+Raw Size: 1.819 TB [0xe8e088b0 Sectors]
+Non Coerced Size: 1.818 TB [0xe8d088b0 Sectors]
+Coerced Size: 1.818 TB [0xe8d00000 Sectors]
+Sector Size:  512
+Firmware state: Online, Spun Up
+Device Firmware Level: 2B6Q
+Shield Counter: 0
+Successful diagnostics completion on :  N/A
+SAS Address(0): 0x3b07b250d55b7502
+Connected Port Number: 2(path0) 
+Inquiry Data: S624NS0RC00003M     Samsung SSD 870 EVO 2TB                 SVT02B6Q
+FDE Capable: Capable
+FDE Enable: Disable
+Secured: Unsecured
+Locked: Unlocked
+Needs EKM Attention: No
+Foreign State: None 
+Device Speed: 6.0Gb/s 
+Link Speed: 6.0Gb/s 
+Media Type: Solid State Device
+Drive:  Not Certified
+Drive Temperature :31C (87.80 F)
+PI Eligibility:  No 
+Drive is formatted for PI information:  No
+PI: No PI
+Drive's NCQ setting : Enabled
+Port-0 :
+Port status: Active
+Port's Linkspeed: 6.0Gb/s 
+Drive has flagged a S.M.A.R.T alert : No
+
+
+
+Enclosure Device ID: 64
+Slot Number: 3
+Drive's position: DiskGroup: 0, Span: 0, Arm: 3
+Enclosure position: 1
+Device Id: 21
+WWN: 5002538f31000004
+Sequence Number: 2
+Media Error Count: 0
+Other Error Count: 12
+Predictive Failure Count: 0
+Last Predictive Failure Event Seq Number: 0
+PD Type: SATA
+
+Raw Size: 1.819 TB [0xe8e088b0 Sectors]
+Non Coerced Size: 1.818 TB [0xe8d088b0 Sectors]
+Coerced Size: 1.818 TB [0xe8d00000 Sectors]
+Sector Size:  512
+Firmware state: Online, Spun Up
+Device Firmware Level: 2B6Q
+Shield Counter: 0
+Successful diagnostics completion on :  N/A
+SAS Address(0): 0x3b07b250d55b7503
+Connected Port Number: 3(path0) 
+Inquiry Data: S624NS0RA00004W     Samsung SSD 870 EVO 2TB                 SVT02B6Q
+FDE Capable: Capable
+FDE Enable: Disable
+Secured: Unsecured
+Locked: Unlocked
+Needs EKM Attention: No
+Foreign State: None 
+Device Speed: 6.0Gb/s 
+Link Speed: 6.0Gb/s 
+Media Type: Solid State Device
+Drive:  Not Certified
+Drive Temperature :30C (86.00 F)
+PI Eligibility:  No 
+Drive is formatted for PI information:  No
+PI: No PI
+Drive's NCQ setting : Enabled
+Port-0 :
+Port status: Active
+Port's Linkspeed: 6.0Gb/s 
+Drive has flagged a S.M.A.R.T alert : No
+
+
+
+
+Exit Code: 0x00

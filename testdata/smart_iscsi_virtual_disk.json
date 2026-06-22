@@ -1,0 +1,56 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "version": [
+      7,
+      0
+    ],
+    "svn_revision": "4883",
+    "platform_info": "x86_64-linux-5.4.225-200.el7.x86_64",
+    "build_info": "(local build)",
+    "argv": [
+      "smartctl",
+      "-j",
+      "-a",
+      "-d",
+      "scsi",
+      "/dev/sdb"
+    ],
+    "exit_status": 4
+  },
+  "device": {
+    "name": "/dev/sdb",
+    "info_name": "/dev/sdb",
+    "type": "scsi",
+    "protocol": "SCSI"
+  },
+  "vendor": "IET",
+  "product": "VIRTUAL-DISK",
+  "model_name": "IET VIRTUAL-DISK",
+  "revision": "0001",
+  "scsi_version": "SPC-3",
+  "user_capacity": {
+    "blocks": 2831155200,
+    "bytes": 1449551462400
+  },
+  "logical_block_size": 512,
+  "serial_number": "000000",
+  "device_type": {
+    "scsi_value": 0,
+    "name": "disk"
+  },
+  "local_time": {
+    "time_t": 1782134221,
+    "asctime": "Mon Jun 22 09:17:01 2026 EDT"
+  },
+  "smart_status": {
+    "passed": true
+  },
+  "temperature": {
+    "current": 0,
+    "drive_trip": 0
+  }
+}

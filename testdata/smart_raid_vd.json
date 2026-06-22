@@ -1,0 +1,55 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "version": [
+      7,
+      2
+    ],
+    "svn_revision": "5155",
+    "platform_info": "x86_64-linux-6.10.6-1.el9.x86_64",
+    "build_info": "(local build)",
+    "argv": [
+      "smartctl",
+      "-j",
+      "-a",
+      "-d",
+      "scsi",
+      "/dev/sda"
+    ],
+    "exit_status": 4
+  },
+  "device": {
+    "name": "/dev/sda",
+    "info_name": "/dev/sda",
+    "type": "scsi",
+    "protocol": "SCSI"
+  },
+  "vendor": "BROADCOM",
+  "product": "MR9560-16i",
+  "model_name": "BROADCOM MR9560-16i",
+  "revision": "5.26",
+  "scsi_version": "SPC-3",
+  "user_capacity": {
+    "blocks": 93746888704,
+    "bytes": 47998407016448
+  },
+  "logical_block_size": 512,
+  "physical_block_size": 4096,
+  "rotation_rate": 0,
+  "serial_number": "00000000000000000000000000000001",
+  "device_type": {
+    "scsi_value": 0,
+    "name": "disk"
+  },
+  "local_time": {
+    "time_t": 1782134423,
+    "asctime": "Mon Jun 22 09:20:23 2026 EDT"
+  },
+  "temperature": {
+    "current": 0,
+    "drive_trip": 0
+  }
+}
